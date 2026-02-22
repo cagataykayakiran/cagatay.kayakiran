@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çağatay Kayakıran | Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">CK<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">Hakkımda</a></li>
+                <li><a href="#skills">Yetenekler</a></li>
+                <li><a href="#experience">Deneyim</a></li>
+                <li><a href="#education">Eğitim</a></li>
+                <li><a href="#contact">İletişim</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Full Stack Developer</div>
+            <h1 class="hero-title">
+                <span class="hero-greeting">Merhaba, ben</span>
+                <span class="hero-name">Çağatay<br>Kayakıran</span>
+            </h1>
+            <p class="hero-description">
+                3+ yıl deneyimli <span class="text-accent">Full Stack Developer</span>.
+                Java & Spring Boot ile ölçeklenebilir backend sistemler, React ile modern frontend arayüzler tasarlıyor ve geliştiriyorum.
+            </p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">İletişime Geç</a>
+                <a href="#experience" class="btn btn-outline">Deneyimlerim</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Yıl Deneyim</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Şirket</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Proje</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="code-header">
+                    <div class="code-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="code-filename">FullStackDev.java</span>
+                </div>
+                <pre class="code-body"><code><span class="kw">public class</span> <span class="cls">FullStackDev</span> {
+
+    <span class="kw">private</span> String name = <span class="str">"Çağatay"</span>;
+    <span class="kw">private</span> String role = <span class="str">"Full Stack"</span>;
+
+    <span class="kw">private</span> String[] backend = {
+        <span class="str">"Java"</span>, <span class="str">"Spring Boot"</span>,
+        <span class="str">"Microservices"</span>, <span class="str">"Kafka"</span>
+    };
+
+    <span class="kw">private</span> String[] frontend = {
+        <span class="str">"React"</span>, <span class="str">"TypeScript"</span>,
+        <span class="str">"Next.js"</span>, <span class="str">"Tailwind"</span>
+    };
+
+    <span class="kw">public</span> String <span class="fn">getPassion</span>() {
+        <span class="kw">return</span> <span class="str">"End-to-end solutions"</span>;
+    }
+}</code></pre>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">01.</span> Hakkımda
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Çukurova Üniversitesi Bilgisayar Mühendisliği mezunuyum. <strong>3+ yıllık profesyonel deneyime</strong>
+                        sahip, backend ağırlıklı full stack bir yazılım geliştiriciyim.
+                        <strong>Microservices mimarileri</strong> tasarlama ve karmaşık iş mantığını yöneten
+                        güçlü <strong>RESTful API'ler</strong> geliştirme konusunda kanıtlanmış bir geçmişe sahibim.
+                    </p>
+                    <p>
+                        <strong>Java 8+</strong> (11 ve 17 dahil) ve <strong>Spring Ekosistemi</strong> ile yüksek performanslı
+                        backend servisleri inşa ediyorum. Frontend tarafında <strong>React</strong>, <strong>TypeScript</strong>
+                        ve modern UI kütüphaneleri ile kullanıcı dostu arayüzler geliştiriyorum.
+                    </p>
+                    <p>
+                        <strong>Kafka</strong> ve <strong>RabbitMQ</strong> ile dağıtık sistemler, <strong>Redis</strong> ile
+                        gelişmiş cache stratejileri kullanıyorum. <strong>Spring Security</strong>, <strong>JWT</strong>
+                        ve <strong>OAuth2</strong> ile güvenli enterprise uygulamalar oluşturuyorum. Temiz kod,
+                        <strong>CI/CD</strong> iş akışları ve sürekli sistem iyileştirmeye adanmış bir geliştiriciyim.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <div class="card-icon">&#60;/&#62;</div>
+                        <h3>Full Stack Developer</h3>
+                        <p>Backend'den frontend'e uçtan uca çözümler</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">&#9881;</div>
+                        <h3>Microservices Architect</h3>
+                        <p>Dağıtık, ölçeklenebilir sistem tasarımı</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">&#9889;</div>
+                        <h3>Performance Engineer</h3>
+                        <p>Sorgu optimizasyonu, caching ve CI/CD</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">02.</span> Yetenekler
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java 8/11/17</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Spring MVC</span>
+                        <span class="skill-tag">Spring Data JPA</span>
+                        <span class="skill-tag">Spring Security</span>
+                        <span class="skill-tag">Hibernate</span>
+                        <span class="skill-tag">REST API</span>
+                        <span class="skill-tag">JWT / OAuth2</span>
+                        <span class="skill-tag">Microservices</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                        <span class="skill-tag">Redux</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3 / SASS</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Veritabanı</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">MS SQL Server</span>
+                        <span class="skill-tag">Redis</span>
+                        <span class="skill-tag">Database Design</span>
+                        <span class="skill-tag">Query Optimization</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Mesajlaşma & DevOps</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Kafka</span>
+                        <span class="skill-tag">RabbitMQ</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Git / GitHub</span>
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">Maven</span>
+                        <span class="skill-tag">Linux</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Mobil</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">Android</span>
+                        <span class="skill-tag">Jetpack Compose</span>
+                        <span class="skill-tag">MVVM</span>
+                        <span class="skill-tag">Dagger-Hilt</span>
+                        <span class="skill-tag">Coroutines</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Mimari & Metodoloji</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Clean Architecture</span>
+                        <span class="skill-tag">OOP / SOLID</span>
+                        <span class="skill-tag">Design Patterns</span>
+                        <span class="skill-tag">Agile / Scrum</span>
+                        <span class="skill-tag">TDD</span>
+                        <span class="skill-tag">RBAC</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section experience" id="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">03.</span> İş Deneyimi
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Software Developer</h3>
+                                <span class="company">Teamso</span>
+                            </div>
+                            <span class="date">Ara 2024 – Günümüz</span>
+                        </div>
+                        <div class="tech-stack">
+                            <span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span><span>Hibernate</span><span>MySQL</span><span>Redis</span><span>Docker</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Enterprise seviye uygulamalar için Java ve Spring Boot ile yüksek performanslı, ölçeklenebilir backend servisleri tasarlama ve geliştirme</li>
+                            <li>MySQL ile ilişkisel veritabanı yönetimi, Spring Data JPA ve Hibernate ile optimize edilmiş veri erişimi ve ORM</li>
+                            <li>SQL sorgu optimizasyonu, Redis ile gelişmiş caching mekanizmaları ve yük dengeleme stratejileri ile performans iyileştirme</li>
+                            <li>Spring Security, JWT ve RBAC ile kapsamlı güvenlik çerçevesi implementasyonu</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Software Developer</h3>
+                                <span class="company">Ülker</span>
+                            </div>
+                            <span class="date">Kas 2023 – Ara 2024</span>
+                        </div>
+                        <div class="tech-stack">
+                            <span>Java</span><span>Spring Boot</span><span>JPA</span><span>Hibernate</span><span>MS SQL Server</span><span>T-SQL</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Satış iş akışlarını otomatize etmek için Java ve Spring Boot ile güçlü RESTful API'ler tasarlama ve geliştirme</li>
+                            <li>Microsoft SQL Server ile ilişkisel veritabanı mimarisi, veri bütünlüğü ve yüksek erişilebilirlik sağlama</li>
+                            <li>Karmaşık T-SQL sorgularını optimize etme, Hibernate/JPA ile gerçek zamanlı satış operasyonları için yüksek hızlı veri erişimi</li>
+                            <li>KPI ve satış metriklerini izlemek için otomatik raporlama modülleri geliştirme</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Software Developer</h3>
+                                <span class="company">Beko</span>
+                            </div>
+                            <span class="date">Haz 2023 – Eki 2023</span>
+                        </div>
+                        <div class="tech-stack">
+                            <span>Kotlin</span><span>Java</span><span>Jetpack Compose</span><span>MVVM</span><span>Dagger-Hilt</span><span>Coroutines</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Android TV uygulamaları tasarlama ve geliştirme, büyük ekran cihazlar için sürükleyici kullanıcı deneyimleri</li>
+                            <li>Jetpack Compose ve Kotlin ile responsive ve dinamik kullanıcı arayüzleri oluşturma</li>
+                            <li>MVVM ve Clean Architecture prensipleri ile modüler, ölçeklenebilir ve bakımı kolay kod yapısı</li>
+                            <li>Dagger-Hilt ile bağımlılık yönetimi ve Kotlin Coroutines ile arka plan görevleri optimizasyonu</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Full Stack Developer</h3>
+                                <span class="company">İnfina Yazılım</span>
+                            </div>
+                            <span class="date">Tem 2023 – Eyl 2023</span>
+                        </div>
+                        <div class="tech-stack">
+                            <span>Java</span><span>Spring Boot</span><span>React</span><span>JavaScript</span><span>MySQL</span><span>Docker</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Java/Spring Boot backend ve React frontend odaklı kapsamlı full-stack geliştirme programı tamamlama</li>
+                            <li>Spring Boot, JPA/Hibernate ve MySQL ile güvenli ve yüksek performanslı backend mimarisi geliştirme</li>
+                            <li>React, JavaScript (ES6+) ve CSS ile sezgisel ve responsive kullanıcı arayüzü mühendisliği</li>
+                            <li>Docker ile uygulama containerization, tutarlı geliştirme ve dağıtım ortamları sağlama</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Software Developer</h3>
+                                <span class="company">E-Commint</span>
+                            </div>
+                            <span class="date">Eki 2022 – Haz 2023</span>
+                        </div>
+                        <div class="tech-stack">
+                            <span>Java</span><span>Spring Boot</span><span>JPA</span><span>Hibernate</span><span>SAP Hybris</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Java ve Spring Boot ile backend servislerinin geliştirilmesi ve bakımı</li>
+                            <li>SAP Hybris platformu üzerinde e-ticaret çözümlerinin implementasyonu</li>
+                            <li>JPA/Hibernate ile veritabanı operasyonlarının yönetimi ve optimizasyonu</li>
+                            <li>Mevcut sistemlerdeki teknik sorunların analizi, teşhisi ve çözümü</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section education" id="education">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">04.</span> Eğitim
+            </h2>
+            <div class="education-single">
+                <div class="edu-card main-edu" data-aos>
+                    <div class="edu-icon">&#127891;</div>
+                    <h3>Bilgisayar Mühendisliği</h3>
+                    <p class="edu-school">Çukurova Üniversitesi</p>
+                    <span class="edu-date">Eyl 2019 – Eyl 2023</span>
+                    <p class="edu-degree">Lisans Derecesi</p>
+                </div>
+            </div>
+            <div class="language-section" data-aos>
+                <h3 class="lang-title">Diller</h3>
+                <div class="lang-items">
+                    <div class="lang-item">
+                        <span class="lang-name">Türkçe</span>
+                        <span class="lang-level">Anadil</span>
+                    </div>
+                    <div class="lang-item">
+                        <span class="lang-name">İngilizce</span>
+                        <span class="lang-level">Profesyonel çalışma yetkinliği</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-number">05.</span> İletişim
+            </h2>
+            <div class="contact-content">
+                <p class="contact-text">
+                    Yeni fırsatlar ve iş birlikleri için her zaman açığım.
+                    Bir projeniz mi var ya da sadece merhaba demek mi istiyorsunuz?
+                    Bana ulaşmaktan çekinmeyin!
+                </p>
+                <a href="mailto:cagataykayakiran@gmail.com" class="btn btn-primary btn-lg">
+                    Merhaba De!
+                </a>
+                <div class="contact-links">
+                    <a href="mailto:cagataykayakiran@gmail.com" class="contact-link" aria-label="Email">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="16" rx="2"/>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                        </svg>
+                        <span>cagataykayakiran@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/cagatay-kayakiran" target="_blank" class="contact-link" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                            <rect x="2" y="9" width="4" height="12"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/cagataykayakiran" target="_blank" class="contact-link" aria-label="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="tel:+905346324274" class="contact-link" aria-label="Phone">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>+90 534 632 42 74</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Tasarlayan & Geliştiren <span class="accent">Çağatay Kayakıran</span></p>
+            <p class="footer-year">&copy; 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
