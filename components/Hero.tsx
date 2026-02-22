@@ -124,7 +124,7 @@ export default function Hero() {
             </span>
           </div>
           <pre className="overflow-x-auto p-6 font-[family-name:var(--font-mono)] text-xs leading-relaxed text-text-secondary md:text-sm">
-            <code>{`\u001b[0m`}<span className="text-purple-400">public class</span>{" "}
+            <code><span className="text-purple-400">public class</span>{" "}
               <span className="text-sky-400">FullStackDev</span>{" "}{"{\n\n"}
               {"    "}<span className="text-purple-400">private</span> String name = <span className="text-green-400">&quot;Çağatay&quot;</span>;{"\n"}
               {"    "}<span className="text-purple-400">private</span> String role = <span className="text-green-400">&quot;Full Stack&quot;</span>;{"\n\n"}
